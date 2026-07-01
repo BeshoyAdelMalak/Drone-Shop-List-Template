@@ -1,0 +1,489 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Exo", sans-serif;
+    width: 100%;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+a, span{
+    display: inline-block;
+}
+
+/*  NavBar                       */
+.navbar{
+    background-color: oklch(96.9% .016 293.756);
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border: solid 1px oklch(89.4% .057 293.283);
+}
+.navbarheader{
+    width: 80%;
+    margin: auto;
+    padding: 16px 0;
+    display: flex;
+}
+.navbar .navbarheader .logo-holder{
+    display: flex;
+    align-items: center;
+}
+.DJIMavic4ProIcon{
+    width: 40px;
+    border-radius: 8px;
+    margin: 0 16px;
+    background-color: oklch(60.6% .25 292.717);  
+}
+.navbar .navbarheader .navbar-links{
+    display: flex;
+    align-items: center;
+}
+.navbar p{
+    font-weight: bold;
+    font-size: 24px;
+}
+.navbar .navbarheader .navbar-links a{
+    color: black;
+    margin: 0 16px;
+    width: fit-content;
+    transition: all .2s;
+    
+    
+    padding: 6px 0px;
+}
+
+.navbar .navbarheader .navbar-links a::before{
+    /* content: ''; */
+    width: 100%;
+    height: 2px;
+    
+    bottom: 0;
+    left: -100%;
+    transition: all .8s;
+    background-color: oklch(60.6% .25 292.717);
+}
+.navbar .navbarheader .navbar-links a:hover::before{
+    left: 0;
+}
+.navbar .navbarheader .navbar-links a:hover{
+    color: oklch(60.6% .25 292.717); 
+}
+
+
+
+
+
+  /* Specs and Discount                              */
+
+.specs{
+    width: 100%;
+    margin-top: 10%;
+}
+
+.purple{
+    color: blueviolet;
+}
+.purpleb{
+    color: white;
+    background-color: blueviolet;
+    border-radius: 40px;
+    width: fit-content;
+    padding: 5px;
+    margin: 5px;
+    display: inline-block;
+}
+.DJIMavic4ProSpecs{
+    width: 80%;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+    align-items: center;
+}
+.DJIMavic4ProSpecs1{
+    width: 50%;    
+}
+.DJIMavic4ProImg{
+    padding: 10px;
+    margin: 10px;
+    width: 60%;
+    border-radius: 40px;
+    border: solid 1px grey;
+    position: relative;
+    
+}
+#DJIMavic4ProImgo{
+    background-color: blueviolet;
+    position: absolute;
+    padding: 15px;
+    margin-top: 40px;
+    margin-left: 50px;
+}
+.DJIMavic4ProImgod{
+    position: relative;
+    display: flex;
+    justify-content: left;
+}
+#inline{
+    display: inline-block;
+}
+#inline .purple{
+    justify-content: space-between;
+    text-align: left;
+    
+}
+.discount{
+    display: inline-flex;
+    text-align: left;
+}
+.sale{
+    font-weight: bolder;
+    font-size: 40px;
+    color: black;
+}
+.orignalprice{
+    text-decoration: line-through;
+    font-weight: light;
+    padding-top: 6px;
+    font-size: 30px;
+    color: black;
+}
+.save{
+    color: red;
+    background-color: rgb(241, 153, 153);
+    border-radius: 60px;
+    font-weight:bold;
+    padding: 10px;
+    margin: 5px;
+    font-size: large;
+    width: fit-content;
+}
+.wishlistbutton{
+    color: black;
+    background-color: white;
+    border-radius: 50px;
+    width: 100%;
+    padding: 6px;
+    margin: 6px;
+}
+.wishlistbuttoni{
+    width: 5%;
+    padding: 5px;
+}
+#submitcart{
+    width: 5%;
+    background-color: blueviolet;
+    padding: 5px;
+}
+.addtocartbutton{
+    color: white;
+    background-color: blueviolet;
+    border-radius: 50px;
+    width: 100%;
+    padding: 6px;
+    margin: 6px;
+}
+
+.specsb{
+    width: 100%;
+}
+
+/*   How We Compare                                      */
+.Compare{
+    margin-top: 70px;
+    width: 100%;
+    background-color: oklch(96.9% .016 293.756);
+}
+.howcompare{
+    width: 80%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 26px;
+    
+}
+.CompareTable{
+    width: 80%;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 25px;
+    padding: 10px;
+    justify-content: space-between;
+    border: solid 1px whitesmoke;
+    background-color: white;
+    text-align: center;
+}
+td{
+    border: solid 0.5px black;
+    padding: 10px;
+    margin: 10px;
+    
+}
+th, td{
+    width: 20%;
+}
+#purplettt{
+    background-color: oklch(78.231% 0.08171 306.064);
+}
+.purpleb2{
+    color: white;
+    background-color: blueviolet;
+    border-radius: 40px;
+    width: fit-content;
+    padding: 10px;
+    margin: 10px;
+    display: inline-flex;
+    border: none;
+}
+
+.tableimg img{
+    width: 10%;
+    padding: 5px;
+    justify-content: left;
+}
+.winnertable{
+    margin-top: 50px;
+    width: 80%;  
+    border-radius: 50px;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    color: green;
+    background-color: snow;
+    border: solid 1px oklch(89.4% .057 293.283);
+}
+.winnertabletext{
+    font-size: large;
+    padding: 30px;
+    text-align: center;
+}
+.winnertableimg{
+    width: 5%;
+
+}
+
+
+
+
+/*   Reviews                    */
+.Reviews{
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.ReviewsSummary{
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;  
+    text-align: center;
+    font-size: large;
+}
+.ReviewCards{
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.Review1, .Review2, .Review3, .Review4{
+    border: solid grey 1px;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 20px;
+}
+.ReviewsTotalInline{
+    display: inline-flex;
+}
+.verifiedpurchase{
+    color: rgb(130, 5, 248);
+    font-weight: bold;
+    background-color: rgb(190, 136, 241);
+    width: fit-content;
+    border-radius: 25px;
+    padding: 5px;
+
+}
+.clearfix{
+    clear: both;
+}
+.ReviewCards img {
+    width: 15%;
+    border-radius: 100%;
+}
+
+.ReviewsTotal{
+    text-align: center;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 35px;
+    border: grey solid;
+    width: 30%;
+    height: fit-content;
+    position: sticky;
+    top: 90;
+    z-index: 20;
+}
+.ReviewsTotal img{
+    width: 10%;
+}
+.reviewstotall{
+    display: flex;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+}
+
+.Review5Button{
+    width: 45%;
+    color: white;
+    background-color: blueviolet;
+    border-radius: 40px;
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px;
+    font-size: medium;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+#Review4r, #Review3r, #Review2r, #Review1r{
+    width: 3%;
+}
+
+/*  Related Products                             */
+.RelatedProducts{
+    background-color: oklch(96.9% .016 293.756);
+}
+.RelatedProductsHeader{
+    text-align: center;
+}
+.products{
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    padding: 5px;
+    justify-content: space-between;
+}
+.products img{
+    max-width: 90%;
+    padding: 5px;
+    border-radius: 40px;
+}
+.Product1t{
+    position: absolute;
+    background-color: greenyellow;
+    width: fit-content;
+    color: white;
+    border-radius: 25px;
+    border: solid 1px grey;
+    padding: 10px;
+    margin-top:10px;
+    margin-left: 10px;
+}
+.Product2t{
+    position: absolute;
+    background-color: green;
+    width: fit-content;
+    color: white;
+    border-radius: 25px;
+    border: solid 1px grey;
+    padding: 10px;
+    margin-top:10px;
+    margin-left: 10px;
+}
+.Product3t{
+    position: absolute;
+    background-color: aqua;
+    width: fit-content;
+    color: white;
+    border-radius: 25px;
+    border: solid 1px grey;
+    padding: 10px;
+    margin-top:10px;
+    margin-left: 10px;
+}
+.Product4t{
+    position: absolute;
+    background-color: tomato;
+    width: fit-content;
+    color: white;
+    border-radius: 25px;
+    border: solid 1px grey;
+    padding: 10px;
+    margin-top:10px;
+    margin-left: 10px;
+}
+.Product1, .Product2, .Product3, .Product4{
+    border: solid 1px white;
+    border-radius: 40px;
+    background-color: white;
+    padding: 20px;
+    margin: 20px;  
+    font-size: medium;
+    text-align: left;
+}
+.RelatedProductsB{
+    border: blueviolet solid 2px;
+    border-radius: 40px;
+    padding: 10px;
+    color: blueviolet;
+    font-weight: bold;
+    width: 25%;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.RelatedProductsB:hover{
+    color: white;
+    background-color: blueviolet;
+}
+
+
+
+
+/*  Page Buttom                               */
+.pagebuttom{
+    background-color: oklch(21% .034 264.665);
+    width: 100%;
+    justify-items: center;
+    color: whitesmoke;
+}
+
+.buttomc{
+    display: flex;
+    width: 80%;
+    justify-content: space-between; 
+    padding: 20px;
+}
+#buttomc{
+    width: 15%;
+    background-color: oklch(21% .034 264.665);
+}
+#DJIMavic4ProIcon22{
+    width: 40px;
+    border-radius: 8px;
+    margin: 0 16px;
+    background-color: oklch(60.6% .25 292.717);  
+}
+
+.buttomchr{
+    border: none;
+    width: 80%;
+    background-color: grey;
+    height: 2px;
+}
+.paymentsmethods{
+    justify-content: space-between;
+    width: 80%;
+}
+#paypal, #visa{
+    width: 7%;
+}
+#mastercard{
+    width: 4%;
+}
